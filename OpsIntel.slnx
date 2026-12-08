@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OpsIntel.Api/OpsIntel.Api.csproj" />
+  </Folder>
+</Solution>
